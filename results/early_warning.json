@@ -25,5 +25,80 @@
    "auc": 0.6042
   }
  },
- "chosen": "boosted trees"
+ "chosen": "boosted trees",
+ "final": {
+  "applications": 2954,
+  "cancelled_share": 0.3744,
+  "plain rate": {
+   "log_loss": 0.6644,
+   "brier": 0.2357,
+   "auc": 0.5
+  },
+  "boosted trees": {
+   "log_loss": 0.6539,
+   "brier": 0.231,
+   "auc": 0.5981,
+   "auc_range": [
+    0.5786,
+    0.619
+   ],
+   "riskiest_fifth": {
+    "applications": 591,
+    "cancelled_share": 0.5008,
+    "share_of_all_cancellations": 0.2676
+   },
+   "calibration": [
+    {
+     "predicted": 0.2714,
+     "actual": 0.2264,
+     "applications": 296
+    },
+    {
+     "predicted": 0.3203,
+     "actual": 0.2736,
+     "applications": 296
+    },
+    {
+     "predicted": 0.3493,
+     "actual": 0.3142,
+     "applications": 296
+    },
+    {
+     "predicted": 0.3751,
+     "actual": 0.3547,
+     "applications": 296
+    },
+    {
+     "predicted": 0.4031,
+     "actual": 0.4,
+     "applications": 295
+    },
+    {
+     "predicted": 0.434,
+     "actual": 0.4102,
+     "applications": 295
+    },
+    {
+     "predicted": 0.4683,
+     "actual": 0.3627,
+     "applications": 295
+    },
+    {
+     "predicted": 0.4983,
+     "actual": 0.4034,
+     "applications": 295
+    },
+    {
+     "predicted": 0.5373,
+     "actual": 0.4847,
+     "applications": 295
+    },
+    {
+     "predicted": 0.6042,
+     "actual": 0.5153,
+     "applications": 295
+    }
+   ]
+  }
+ }
 }
