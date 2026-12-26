@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 test("the map explains the chosen status", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("combobox").selectOption("Documents missing");
-  await expect(page.getByRole("rowheader", { name: "Documents being checked" })).toBeVisible();
+  await expect(page.getByRole("rowheader", { name: "Documents being checked", exact: true })).toBeVisible();
 });
 
 test("a shorter limit never makes loans slower", async ({ page }) => {
