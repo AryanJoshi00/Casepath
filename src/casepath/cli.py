@@ -50,3 +50,7 @@ def main() -> None:
     uvicorn.run(
         create_app(database, results), host="127.0.0.1", port=options.port, log_level="warning"
     )
+
+
+if __name__ == "__main__":
+    main()
