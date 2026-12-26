@@ -1,0 +1,876 @@
+{
+ "overview": {
+  "applications": 31509,
+  "events": 1202267,
+  "approved": 17228,
+  "denied": 3752,
+  "cancelled": 10431,
+  "still_open": 98,
+  "approved_median_days": 14.8227,
+  "approved_p90_days": 32.875,
+  "offers_sent": 31362,
+  "documents_returned": 21870,
+  "first_day": "2016-01-01",
+  "last_day": "2016-12-31"
+ },
+ "flow": [
+  {
+   "source": "Being completed",
+   "target": "Ready for an offer",
+   "times": 31509,
+   "applications": 31509,
+   "median_days": 0.8633,
+   "p90_days": 3.1476
+  },
+  {
+   "source": "Ready for an offer",
+   "target": "Offer sent",
+   "times": 31362,
+   "applications": 31362,
+   "median_days": 0.0031,
+   "p90_days": 0.0092
+  },
+  {
+   "source": "Documents being checked",
+   "target": "Documents missing",
+   "times": 23052,
+   "applications": 15003,
+   "median_days": 0.8626,
+   "p90_days": 4.9967
+  },
+  {
+   "source": "Offer sent",
+   "target": "Documents being checked",
+   "times": 21870,
+   "applications": 21870,
+   "median_days": 7.7798,
+   "p90_days": 18.0197
+  },
+  {
+   "source": "Created",
+   "target": "Submitted online",
+   "times": 20423,
+   "applications": 20423,
+   "median_days": 0.0,
+   "p90_days": 0.0
+  },
+  {
+   "source": "Submitted online",
+   "target": "Being completed",
+   "times": 20423,
+   "applications": 20423,
+   "median_days": 0.0008,
+   "p90_days": 0.0418
+  },
+  {
+   "source": "Documents missing",
+   "target": "Documents being checked",
+   "times": 16939,
+   "applications": 11668,
+   "median_days": 1.0138,
+   "p90_days": 6.9873
+  },
+  {
+   "source": "Documents being checked",
+   "target": "Approved",
+   "times": 12291,
+   "applications": 12291,
+   "median_days": 0.7179,
+   "p90_days": 4.18
+  },
+  {
+   "source": "Created",
+   "target": "Being completed",
+   "times": 11086,
+   "applications": 11086,
+   "median_days": 0.0,
+   "p90_days": 0.0
+  },
+  {
+   "source": "Offer sent",
+   "target": "Cancelled",
+   "times": 9307,
+   "applications": 9307,
+   "median_days": 30.7029,
+   "p90_days": 30.9459
+  },
+  {
+   "source": "Documents missing",
+   "target": "Approved",
+   "times": 4937,
+   "applications": 4937,
+   "median_days": 3.7437,
+   "p90_days": 15.7258
+  },
+  {
+   "source": "Documents being checked",
+   "target": "Denied",
+   "times": 3373,
+   "applications": 3373,
+   "median_days": 2.0249,
+   "p90_days": 6.0269
+  },
+  {
+   "source": "Documents missing",
+   "target": "Cancelled",
+   "times": 924,
+   "applications": 924,
+   "median_days": 7.3632,
+   "p90_days": 35.8648
+  },
+  {
+   "source": "Documents missing",
+   "target": "Denied",
+   "times": 210,
+   "applications": 210,
+   "median_days": 0.2127,
+   "p90_days": 6.2115
+  },
+  {
+   "source": "Offer sent",
+   "target": "Denied",
+   "times": 132,
+   "applications": 132,
+   "median_days": 2.9856,
+   "p90_days": 23.6387
+  },
+  {
+   "source": "Ready for an offer",
+   "target": "Cancelled",
+   "times": 110,
+   "applications": 110,
+   "median_days": 0.0128,
+   "p90_days": 28.855
+  },
+  {
+   "source": "Documents being checked",
+   "target": "Cancelled",
+   "times": 90,
+   "applications": 90,
+   "median_days": 1.2699,
+   "p90_days": 5.6928
+  },
+  {
+   "source": "Ready for an offer",
+   "target": "Denied",
+   "times": 37,
+   "applications": 37,
+   "median_days": 0.0124,
+   "p90_days": 0.5542
+  },
+  {
+   "source": "Documents being checked",
+   "target": "Documents being checked",
+   "times": 7,
+   "applications": 7,
+   "median_days": 0.0005,
+   "p90_days": 0.009
+  },
+  {
+   "source": "Documents missing",
+   "target": "Documents missing",
+   "times": 3,
+   "applications": 3,
+   "median_days": 0.0011,
+   "p90_days": 0.0017
+  }
+ ],
+ "variants": {
+  "different_paths": 101,
+  "top_share": 0.7781,
+  "top": [
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Cancelled",
+    "applications": 6840,
+    "median_days": 31.9185
+   },
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Documents being checked > Documents missing > Documents being checked > Approved",
+    "applications": 2956,
+    "median_days": 14.2138
+   },
+   {
+    "path": "Created > Being completed > Ready for an offer > Offer sent > Cancelled",
+    "applications": 2467,
+    "median_days": 30.7619
+   },
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Documents being checked > Approved",
+    "applications": 2301,
+    "median_days": 11.9851
+   },
+   {
+    "path": "Created > Being completed > Ready for an offer > Offer sent > Documents being checked > Approved",
+    "applications": 2280,
+    "median_days": 10.8093
+   },
+   {
+    "path": "Created > Being completed > Ready for an offer > Offer sent > Documents being checked > Documents missing > Documents being checked > Approved",
+    "applications": 2134,
+    "median_days": 12.9734
+   },
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Documents being checked > Documents missing > Approved",
+    "applications": 1674,
+    "median_days": 17.457
+   },
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Documents being checked > Denied",
+    "applications": 1660,
+    "median_days": 13.8329
+   },
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Documents being checked > Documents missing > Documents being checked > Documents missing > Documents being checked > Approved",
+    "applications": 1130,
+    "median_days": 19.0046
+   },
+   {
+    "path": "Created > Submitted online > Being completed > Ready for an offer > Offer sent > Documents being checked > Documents missing > Documents being checked > Documents missing > Approved",
+    "applications": 1075,
+    "median_days": 22.6277
+   }
+  ]
+ },
+ "waiting": {
+  "by_status": [
+   {
+    "status": "Offer sent",
+    "waits_on": "customer",
+    "visits": 31309,
+    "applications": 31309,
+    "median_days": 9.9697,
+    "p90_days": 30.8215,
+    "total_days": 479823.4336
+   },
+   {
+    "status": "Documents missing",
+    "waits_on": "customer",
+    "visits": 23013,
+    "applications": 14985,
+    "median_days": 1.0936,
+    "p90_days": 11.0489,
+    "total_days": 91967.9021
+   },
+   {
+    "status": "Documents being checked",
+    "waits_on": "bank",
+    "visits": 38813,
+    "applications": 21870,
+    "median_days": 0.858,
+    "p90_days": 4.986,
+    "total_days": 65699.821
+   },
+   {
+    "status": "Being completed",
+    "waits_on": "both",
+    "visits": 31509,
+    "applications": 31509,
+    "median_days": 0.8633,
+    "p90_days": 3.1476,
+    "total_days": 44677.9418
+   },
+   {
+    "status": "Ready for an offer",
+    "waits_on": "bank",
+    "visits": 31509,
+    "applications": 31509,
+    "median_days": 0.0031,
+    "p90_days": 0.0094,
+    "total_days": 4767.6373
+   },
+   {
+    "status": "Submitted online",
+    "waits_on": "bank",
+    "visits": 20423,
+    "applications": 20423,
+    "median_days": 0.0008,
+    "p90_days": 0.0418,
+    "total_days": 961.3533
+   },
+   {
+    "status": "Created",
+    "waits_on": "bank",
+    "visits": 31509,
+    "applications": 31509,
+    "median_days": 0.0,
+    "p90_days": 0.0,
+    "total_days": 0.0834
+   }
+  ],
+  "approved_mean_days": [
+   {
+    "waits_on": "bank",
+    "mean_days": 3.0895
+   },
+   {
+    "waits_on": "both",
+    "mean_days": 1.249
+   },
+   {
+    "waits_on": "customer",
+    "mean_days": 13.7732
+   }
+  ],
+  "hands_on": [
+   {
+    "task": "W_Validate application",
+    "applications": 21870,
+    "median_minutes": 9.8444,
+    "p90_minutes": 56.6186,
+    "capped_share": 0.0035
+   },
+   {
+    "task": "W_Complete application",
+    "applications": 29646,
+    "median_minutes": 8.3547,
+    "p90_minutes": 20.521,
+    "capped_share": 0.0012
+   },
+   {
+    "task": "W_Call incomplete files",
+    "applications": 15003,
+    "median_minutes": 7.9152,
+    "p90_minutes": 27.6988,
+    "capped_share": 0.0021
+   },
+   {
+    "task": "W_Call after offers",
+    "applications": 31362,
+    "median_minutes": 2.995,
+    "p90_minutes": 9.5755,
+    "capped_share": 0.0065
+   },
+   {
+    "task": "W_Assess potential fraud",
+    "applications": 301,
+    "median_minutes": 19.6287,
+    "p90_minutes": 174.3002,
+    "capped_share": 0.0696
+   },
+   {
+    "task": "W_Handle leads",
+    "applications": 3643,
+    "median_minutes": 1.3761,
+    "p90_minutes": 4.6631,
+    "capped_share": 0.0028
+   }
+  ]
+ },
+ "documents": {
+  "all_applications": [
+   {
+    "asked_again": false,
+    "applications": 16453,
+    "approved_share": 0.2784
+   },
+   {
+    "asked_again": true,
+    "applications": 14958,
+    "approved_share": 0.8455
+   }
+  ],
+  "after_documents_arrive": [
+   {
+    "requests": 0,
+    "applications": 6867,
+    "approved_share": 0.6671,
+    "median_days_to_approval": 1.7886
+   },
+   {
+    "requests": 1,
+    "applications": 9298,
+    "approved_share": 0.8245,
+    "median_days_to_approval": 4.9544
+   },
+   {
+    "requests": 2,
+    "applications": 3952,
+    "approved_share": 0.8783,
+    "median_days_to_approval": 8.0077
+   },
+   {
+    "requests": 3,
+    "applications": 1230,
+    "approved_share": 0.8846,
+    "median_days_to_approval": 12.8171
+   },
+   {
+    "requests": 4,
+    "applications": 478,
+    "approved_share": 0.8828,
+    "median_days_to_approval": 17.7348
+   }
+  ]
+ },
+ "silence": {
+  "offers": 31362,
+  "cancelled_while_waiting": 9307,
+  "share_of_all_cancellations": 0.8922,
+  "cancelled_on_day_30": 7156,
+  "curve": [
+   {
+    "day": 0,
+    "waiting": 31362,
+    "replied": 0.0,
+    "cancelled": 0.0
+   },
+   {
+    "day": 1,
+    "waiting": 30679,
+    "replied": 0.0159,
+    "cancelled": 0.0058
+   },
+   {
+    "day": 2,
+    "waiting": 30353,
+    "replied": 0.0239,
+    "cancelled": 0.0083
+   },
+   {
+    "day": 3,
+    "waiting": 29684,
+    "replied": 0.0433,
+    "cancelled": 0.0102
+   },
+   {
+    "day": 4,
+    "waiting": 28586,
+    "replied": 0.0746,
+    "cancelled": 0.0139
+   },
+   {
+    "day": 5,
+    "waiting": 27171,
+    "replied": 0.1136,
+    "cancelled": 0.0201
+   },
+   {
+    "day": 6,
+    "waiting": 24284,
+    "replied": 0.2015,
+    "cancelled": 0.0241
+   },
+   {
+    "day": 7,
+    "waiting": 20847,
+    "replied": 0.3077,
+    "cancelled": 0.0275
+   },
+   {
+    "day": 8,
+    "waiting": 18481,
+    "replied": 0.3808,
+    "cancelled": 0.0299
+   },
+   {
+    "day": 9,
+    "waiting": 16827,
+    "replied": 0.4322,
+    "cancelled": 0.0312
+   },
+   {
+    "day": 10,
+    "waiting": 15607,
+    "replied": 0.4698,
+    "cancelled": 0.0326
+   },
+   {
+    "day": 11,
+    "waiting": 14634,
+    "replied": 0.4996,
+    "cancelled": 0.0338
+   },
+   {
+    "day": 12,
+    "waiting": 13790,
+    "replied": 0.5255,
+    "cancelled": 0.0348
+   },
+   {
+    "day": 13,
+    "waiting": 12958,
+    "replied": 0.5508,
+    "cancelled": 0.036
+   },
+   {
+    "day": 14,
+    "waiting": 12096,
+    "replied": 0.5773,
+    "cancelled": 0.037
+   },
+   {
+    "day": 15,
+    "waiting": 11422,
+    "replied": 0.5977,
+    "cancelled": 0.038
+   },
+   {
+    "day": 16,
+    "waiting": 10918,
+    "replied": 0.6131,
+    "cancelled": 0.0388
+   },
+   {
+    "day": 17,
+    "waiting": 10610,
+    "replied": 0.6225,
+    "cancelled": 0.0392
+   },
+   {
+    "day": 18,
+    "waiting": 10330,
+    "replied": 0.6309,
+    "cancelled": 0.0397
+   },
+   {
+    "day": 19,
+    "waiting": 10087,
+    "replied": 0.6382,
+    "cancelled": 0.0401
+   },
+   {
+    "day": 20,
+    "waiting": 9864,
+    "replied": 0.6449,
+    "cancelled": 0.0405
+   },
+   {
+    "day": 21,
+    "waiting": 9613,
+    "replied": 0.6526,
+    "cancelled": 0.0408
+   },
+   {
+    "day": 22,
+    "waiting": 9405,
+    "replied": 0.6589,
+    "cancelled": 0.0412
+   },
+   {
+    "day": 23,
+    "waiting": 9217,
+    "replied": 0.6645,
+    "cancelled": 0.0415
+   },
+   {
+    "day": 24,
+    "waiting": 9082,
+    "replied": 0.6685,
+    "cancelled": 0.0418
+   },
+   {
+    "day": 25,
+    "waiting": 8957,
+    "replied": 0.6722,
+    "cancelled": 0.042
+   },
+   {
+    "day": 26,
+    "waiting": 8847,
+    "replied": 0.6756,
+    "cancelled": 0.0422
+   },
+   {
+    "day": 27,
+    "waiting": 8726,
+    "replied": 0.679,
+    "cancelled": 0.0426
+   },
+   {
+    "day": 28,
+    "waiting": 8591,
+    "replied": 0.6829,
+    "cancelled": 0.0429
+   },
+   {
+    "day": 29,
+    "waiting": 8463,
+    "replied": 0.6865,
+    "cancelled": 0.0432
+   },
+   {
+    "day": 30,
+    "waiting": 8369,
+    "replied": 0.689,
+    "cancelled": 0.0435
+   },
+   {
+    "day": 31,
+    "waiting": 1152,
+    "replied": 0.6906,
+    "cancelled": 0.2722
+   },
+   {
+    "day": 32,
+    "waiting": 1044,
+    "replied": 0.6917,
+    "cancelled": 0.2747
+   },
+   {
+    "day": 33,
+    "waiting": 958,
+    "replied": 0.6928,
+    "cancelled": 0.2763
+   },
+   {
+    "day": 34,
+    "waiting": 891,
+    "replied": 0.6938,
+    "cancelled": 0.2773
+   },
+   {
+    "day": 35,
+    "waiting": 812,
+    "replied": 0.6946,
+    "cancelled": 0.279
+   },
+   {
+    "day": 36,
+    "waiting": 760,
+    "replied": 0.6952,
+    "cancelled": 0.28
+   },
+   {
+    "day": 37,
+    "waiting": 698,
+    "replied": 0.6959,
+    "cancelled": 0.2813
+   },
+   {
+    "day": 38,
+    "waiting": 634,
+    "replied": 0.6967,
+    "cancelled": 0.2826
+   },
+   {
+    "day": 39,
+    "waiting": 595,
+    "replied": 0.6972,
+    "cancelled": 0.2833
+   },
+   {
+    "day": 40,
+    "waiting": 567,
+    "replied": 0.6976,
+    "cancelled": 0.2838
+   }
+  ]
+ },
+ "rules": [
+  {
+   "rule": "One person made the offer and approved the loan",
+   "note": "Two pairs of eyes are a common control in lending. The log does not say whether this bank requires it.",
+   "applications": 77,
+   "of": 17228
+  },
+  {
+   "rule": "Approved straight from 'documents missing', with no new check recorded",
+   "note": "Either the last check was not recorded, or files were accepted while still marked missing.",
+   "applications": 4937,
+   "of": 17228
+  },
+  {
+   "rule": "A decision was made with no document check at all",
+   "note": "Approvals or refusals that skipped the check.",
+   "applications": 169,
+   "of": 20980
+  },
+  {
+   "rule": "More than one ending",
+   "note": "An application should end once.",
+   "applications": 1,
+   "of": 31411
+  },
+  {
+   "rule": "Offer sent and still open more than 45 days later",
+   "note": "Silent applications normally close after 30 days.",
+   "applications": 373,
+   "of": 31362
+  }
+ ],
+ "follow_up": {
+  "silent_after_7_days": 19668,
+  "cancelled_share": 0.4077,
+  "called": {
+   "applications": 18021,
+   "cancelled_share": 0.4094
+  },
+  "not_called": {
+   "applications": 1647,
+   "cancelled_share": 0.3892
+  },
+  "odds_of_cancelling": [
+   {
+    "factor": "Called again within 7 days",
+    "odds_ratio": 0.917,
+    "low": 0.79,
+    "high": 1.064,
+    "adjusted_p": 0.25438
+   },
+   {
+    "factor": "Asked to raise a limit",
+    "odds_ratio": 0.72,
+    "low": 0.637,
+    "high": 0.813,
+    "adjusted_p": 0.0
+   },
+   {
+    "factor": "Applied online",
+    "odds_ratio": 1.479,
+    "low": 1.369,
+    "high": 1.597,
+    "adjusted_p": 0.0
+   },
+   {
+    "factor": "Larger amount (1 SD)",
+    "odds_ratio": 0.981,
+    "low": 0.949,
+    "high": 1.014,
+    "adjusted_p": 0.25438
+   },
+   {
+    "factor": "To take over a loan",
+    "odds_ratio": 0.75,
+    "low": 0.686,
+    "high": 0.82,
+    "adjusted_p": 0.0
+   },
+   {
+    "factor": "Home improvement",
+    "odds_ratio": 0.746,
+    "low": 0.687,
+    "high": 0.81,
+    "adjusted_p": 0.0
+   },
+   {
+    "factor": "Car",
+    "odds_ratio": 1.168,
+    "low": 1.079,
+    "high": 1.264,
+    "adjusted_p": 0.00016
+   }
+  ]
+ },
+ "what_if": [
+  {
+   "status": "Documents being checked",
+   "limit_days": 1.0,
+   "applications": 17228,
+   "changed": 11715,
+   "median_before": 14.82,
+   "median_after": 12.89,
+   "p90_before": 32.87,
+   "p90_after": 30.61
+  },
+  {
+   "status": "Documents being checked",
+   "limit_days": 2.0,
+   "applications": 17228,
+   "changed": 8615,
+   "median_before": 14.82,
+   "median_after": 13.62,
+   "p90_before": 32.87,
+   "p90_after": 31.37
+  },
+  {
+   "status": "Documents being checked",
+   "limit_days": 3.0,
+   "applications": 17228,
+   "changed": 6140,
+   "median_before": 14.82,
+   "median_after": 13.94,
+   "p90_before": 32.87,
+   "p90_after": 31.87
+  },
+  {
+   "status": "Documents missing",
+   "limit_days": 1.0,
+   "applications": 17228,
+   "changed": 8056,
+   "median_before": 14.82,
+   "median_after": 13.02,
+   "p90_before": 32.87,
+   "p90_after": 24.94
+  },
+  {
+   "status": "Documents missing",
+   "limit_days": 2.0,
+   "applications": 17228,
+   "changed": 6302,
+   "median_before": 14.82,
+   "median_after": 13.61,
+   "p90_before": 32.87,
+   "p90_after": 25.82
+  },
+  {
+   "status": "Documents missing",
+   "limit_days": 3.0,
+   "applications": 17228,
+   "changed": 5320,
+   "median_before": 14.82,
+   "median_after": 13.85,
+   "p90_before": 32.87,
+   "p90_after": 26.7
+  },
+  {
+   "status": "Offer sent",
+   "limit_days": 1.0,
+   "applications": 17228,
+   "changed": 16859,
+   "median_before": 14.82,
+   "median_after": 7.02,
+   "p90_before": 32.87,
+   "p90_after": 19.8
+  },
+  {
+   "status": "Offer sent",
+   "limit_days": 2.0,
+   "applications": 17228,
+   "changed": 16683,
+   "median_before": 14.82,
+   "median_after": 8.01,
+   "p90_before": 32.87,
+   "p90_after": 20.79
+  },
+  {
+   "status": "Offer sent",
+   "limit_days": 3.0,
+   "applications": 17228,
+   "changed": 16215,
+   "median_before": 14.82,
+   "median_after": 8.98,
+   "p90_before": 32.87,
+   "p90_after": 21.77
+  },
+  {
+   "status": "Being completed",
+   "limit_days": 1.0,
+   "applications": 17228,
+   "changed": 6892,
+   "median_before": 14.82,
+   "median_after": 14.18,
+   "p90_before": 32.87,
+   "p90_after": 31.66
+  },
+  {
+   "status": "Being completed",
+   "limit_days": 2.0,
+   "applications": 17228,
+   "changed": 3121,
+   "median_before": 14.82,
+   "median_after": 14.64,
+   "p90_before": 32.87,
+   "p90_after": 31.91
+  },
+  {
+   "status": "Being completed",
+   "limit_days": 3.0,
+   "applications": 17228,
+   "changed": 1617,
+   "median_before": 14.82,
+   "median_after": 14.72,
+   "p90_before": 32.87,
+   "p90_after": 31.97
+  }
+ ]
+}
