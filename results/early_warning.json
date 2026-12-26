@@ -1,0 +1,29 @@
+{
+ "applications": {
+  "learn": 10694,
+  "choose": 3101
+ },
+ "scores": {
+  "plain rate": {
+   "log_loss": 0.6784,
+   "brier": 0.2427,
+   "auc": 0.5
+  },
+  "rate by group": {
+   "log_loss": 0.6681,
+   "brier": 0.2377,
+   "auc": 0.5767
+  },
+  "logistic regression": {
+   "log_loss": 0.6659,
+   "brier": 0.2366,
+   "auc": 0.5922
+  },
+  "boosted trees": {
+   "log_loss": 0.6628,
+   "brier": 0.2351,
+   "auc": 0.6042
+  }
+ },
+ "chosen": "boosted trees"
+}

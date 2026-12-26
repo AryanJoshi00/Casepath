@@ -22,3 +22,15 @@ Written after looking at counts and waiting times, and before fitting any model.
 
 **Comparing groups.** Cases are compared only at a shared moment, among those that got that far. Whole-case
 comparisons mislead here: customers who never reply can never be asked for missing documents.
+
+## Change made before the final period was scored
+
+The first comparison gave logistic regression an AUC of 0.84 in the choosing period, against 0.58 for
+simple group rates. That was too good, and it was a leak. `CreditScore` sits on the "offer created" event,
+but it is filled in for 89% of offers that were later accepted and about 0.02% of the others. The bank's
+system must have written it back afterwards. `Accepted` and `Selected` on the same event also describe
+what happened later.
+
+Ignoring later events does not catch this, because the value is attached to an earlier one. All three
+fields are now banned as inputs, and a test enforces it. The methods were then compared again. The final
+period had not been looked at.
